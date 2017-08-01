@@ -1,13 +1,15 @@
 ### Documentation Wiki
 
-[`jsinterop-gen` Command Line Arguments](Command-Line-Arguments)
+[[images/jsinterop.png|alt=logo]]
 
-[How the generator works](Theory-of-Operation)
+#### General Information
 
-[IDL Extended Attributes](Extended-Attributes)
+- [`jsinterop-gen` Command Line Arguments](Command-Line-Arguments)
+- [gwt-jlement Goals and Non Goals](gwt\-jlement-Goals and Non Goals)
+- [How you can help](How-you-can-help)
+- [Roadmap](Roadmap)
 
-[Generator Extensions](Extensions)
-
-[Roadmap](Roadmap)
-
-[How you can help](How-you-can-help)
+#### Information for Contributors
+- [How the generator works](Theory-of-Operation)
+- [IDL Extended Attributes](Extended-Attributes)
+- [Generator Extensions](Extensions)
