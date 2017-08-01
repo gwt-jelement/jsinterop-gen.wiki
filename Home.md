@@ -1,4 +1,4 @@
-### jsinterop-gen Documentation Wiki
+### Documentation Wiki
 
 [`jsinterop-gen` Command Line Arguments](Command-Line-Arguments)
 
