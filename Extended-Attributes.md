@@ -11,6 +11,27 @@ These additional extended attributes are defined and implemented specifically fo
 - `GenericReturn`: for a method that returns type X, generate instead a return type of
 \<T\> \<T extends X\>`. Applies to interface methods only (including callbacks when defined 
 as callback interface).
+
+Example:
+
+The IDL interface method definition `HTMLElement createElement(String tagName);`
+
+would generate the following Java code
+
+```
+@JSMethod
+public final native HTMLElement createElement(String tagName);
+```
+If we add the [GenericReturn] extended attrbute in front of the method definition, 
+`[GenericReturn] HTMLElement createElement(String tagName);`
+
+the following Java code is emitted instead:
+```
+@JSMethod
+public final native <T> <T extends HTMLElement> createElement(String tagName);
+```
+This allows for example calling document.createElement without a need to cast to the target type. 
+
 - `GenericSub(T)`: substitutes the following type with the type parameter. Applies
 to methods (for their return type), method arguments, interface attributes and dictionary 
 members.
