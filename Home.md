@@ -1,7 +1,9 @@
 ### jsinterop-gen Documentation Wiki
 
-[How the generator works](TheoryOfOperation)
+[jsinterop-gen command line arguments](Command-Line-Arguments)
+
+[How the generator works](Theory-of-Operation)
 
 [IDL Extended Attributes](Extended-Attributes)
 
-[Writing Extensions](Extensions)
+[Generator Extensions](Extensions)
