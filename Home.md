@@ -1,6 +1,6 @@
 ### jsinterop-gen Documentation Wiki
 
-[How the generator works](TheoryOfOperation]
+[How the generator works](TheoryOfOperation)
 
 [Supported IDL Extended Attributes](ExtendedAttributes)
 
