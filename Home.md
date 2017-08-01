@@ -2,6 +2,6 @@
 
 [How the generator works](TheoryOfOperation)
 
-[Supported IDL Extended Attributes](ExtendedAttributes)
+[IDL Extended Attributes](Extended Attributes)
 
 [Writing Extensions](Extensions)
