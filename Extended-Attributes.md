@@ -5,7 +5,7 @@ The following standard extended attributes are supported by the generator:
 - NamedConstructor: creates a new interface extending from the one where the named
 constructor is defined, with the name of the named constructor, and adds
 the constructor (Example: named constructor `Image` defined in `HTMLImageElement`).
-- NoInterfaceObject: marks an interface definition as an abstract definition, that does not have a corresponding class in the model, but rather is meant to be implemented by other classes.
+- ~~NoInterfaceObject: marks an interface definition as an abstract definition, that does not have a corresponding class in the model, but rather is meant to be implemented by other classes.~~
 
 These additional extended attributes are defined and implemented specifically for jsinterop-gen:
 - `GenericReturn`: for a method that returns type X, generate instead a return type of
