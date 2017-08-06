@@ -9,6 +9,7 @@
 - [Roadmap](Roadmap)
 
 #### Information for Contributors
-- [How the generator works](Theory-of-Operation)
+- [How the generator works](Theory%20of%20Operation)
+- [Model description](Model%20Description)
 - [IDL Extended Attributes](Extended-Attributes)
 - [Generator Extensions](Extensions)
