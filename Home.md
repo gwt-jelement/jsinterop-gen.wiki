@@ -1,6 +1,6 @@
 ### Documentation Wiki
 
-[[images/jsinterop.png|alt=logo]]
+![logo](wiki/images/jsinterop.png).
 
 #### General Information
 - [`jsinterop-gen` Command Line Arguments](Command-Line-Arguments)
