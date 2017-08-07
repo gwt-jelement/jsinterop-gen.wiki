@@ -22,7 +22,7 @@ would generate the following Java code
 @JSMethod
 public final native HTMLElement createElement(String tagName);
 ```
-If we add the [GenericReturn] extended attrbute in front of the method definition, 
+If we add the [GenericReturn] extended attribute in front of the method definition,
 `[GenericReturn] HTMLElement createElement(String tagName);`
 
 the following Java code is emitted instead:
@@ -35,15 +35,15 @@ This allows for example calling document.createElement without a need to cast to
 - `GenericSub(T)`: substitutes the following type with the type parameter. Applies
 to methods (for their return type), method arguments, interface attributes and dictionary 
 members.
-- `GenericParameter(T)`: makes the type a type parameterized with T. Applies to interfaces, 
-dictionaries, methods (for their return type) if the return type is ObjectType,
-method arguments if the type is ObjectType, and dictionary members if the type
-is ObjectType
+- `GenericParameter(T)`: makes the type a type parameterised with T.
+  Applies to interfaces, dictionaries, methods (for their return type)
+  if the return type is ObjectType, method arguments if the type is
+  ObjectType, and dictionary members if the type is ObjectType
 - `GenericExtend(T)` same as GenericParameter, but for the extended type.
 - `Deprecated`: adds the `@Deprecated` annotation to the method or attribute. Currently 
 applies to interface methods and attributes only.
-- `JsTypeName(newTypeName)`: overrides the default @JsType name with newTypeName. Cuurently 
-  applies to interfaces only.
+- `JsTypeName(newTypeName)`: overrides the default @JsType name with
+  newTypeName. Currently applies to interfaces only.
 - `JsPropertyName(newPropName)`: overrides the default @JsProperty name with newPropName. 
 Currently applies to interface static attributes only, since those are generated as fields 
 (others are generated with getters and setters)
