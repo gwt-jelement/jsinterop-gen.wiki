@@ -111,7 +111,9 @@ As of this writing, the following processors run on the model:
   `MethodUnionArgsExpander` processor, but for the attributes of
   interface definitions.
 - `AttributeEnumTypeProcessor`:
-- `DictionaryMemberUnionTypeProcessor`:
+- `DictionaryMemberUnionTypeProcessor`: This processor does the same as
+  the `MethodUnionArgsExpander` processor, but for the fields of dictionary
+  definitions.
 - `DictionaryMemberEnumTypeProcessor`
 - `SuperCallConstructorProcessor`
 - `AttributeConflictingOverlayRemover`
